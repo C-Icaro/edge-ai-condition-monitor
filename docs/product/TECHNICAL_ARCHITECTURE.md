@@ -1,8 +1,10 @@
 # Technical Architecture
 
-Status: `provisional`
+Status: `historical_v1_on_hold`
 
-## Blocos
+> Arquitetura do monitor de condição V1. Preservada como histórico e bloqueada até que a V2 selecione outro conceito e produza sua própria arquitetura.
+
+## Blocos históricos
 
 ```text
 USB-C 5 V -> proteção/regulação -> ESP32-S3

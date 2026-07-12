@@ -1,27 +1,37 @@
 # TASKS
 
-Status: `proposal_ready`
+Status: `concept_discovery_v2`
 
 ## Concluído
 
 - [x] Resumir a oportunidade e o briefing.
 - [x] Pesquisar o perfil público sem usar homônimos ambíguos.
 - [x] Comparar quatro conceitos com critérios ponderados.
-- [x] Selecionar o monitor de condição vibration-first.
-- [x] Definir limites de alegação e escopo de segurança.
-- [x] Preparar rascunho de resposta à JLCPCB.
+- [x] Selecionar inicialmente o monitor de condição vibration-first.
+- [x] Reabrir a seleção após feedback de baixa vontade autoral.
+- [x] Identificar pouco movimento/impacto visual como causa principal.
+- [x] Pesquisar seis alternativas robóticas, maker e cinéticas.
+- [x] Criar matriz V2 com critério autoral corrigido.
+- [x] Colocar o rascunho V1 em espera.
 - [x] Criar cama de teste mínima do repositório.
 
 ## Agora
 
-- [ ] Revisar e autorizar o envio de `docs/partnership/RESPONSE_DRAFT.md`.
+- [ ] Usuário escolher duas finalistas em `docs/product/CONCEPT_EXPLORATION_V2.md`.
+- [ ] Criar storyboard de 30 segundos para cada finalista.
+- [ ] Estimar BOM, peças 3D, serviços JLCPCB e riscos de cada finalista.
+- [ ] Executar prova barata de um movimento por finalista.
+- [ ] Confirmar que cada conceito continua útil sem IA.
+- [ ] Registrar seleção final ou nova iteração.
+
+## Depois de `CONCEPT-SELECTED`
+
+- [ ] Reescrever a proposta com o conceito aprovado.
 - [ ] Confirmar com a JLCPCB orçamento/crédito, PCB/PCBA, impressão 3D, frete, impostos, quantidade e número de revisões.
 - [ ] Confirmar kit ou verba audiovisual, modalidade, propriedade, frete, tributos, seguro e eventual devolução.
 - [ ] Confirmar direitos de repostagem, exclusividade e escopo da revisão prévia.
 - [ ] Definir canal principal com base em métricas reais de audiência.
 - [ ] Escolher EasyEDA Pro ou KiCad em `DEC-20260712-006`.
-- [ ] Auditar disponibilidade de ESP32-S3, sensor de vibração, proteção USB e passivos na biblioteca de montagem.
-- [ ] Montar prova de viabilidade com placas de desenvolvimento antes de congelar a PCB.
 
 ## Depois do aceite da parceria
 
@@ -30,11 +40,11 @@ Status: `proposal_ready`
 - [ ] Criar layout e revisar DRC/DFM.
 - [ ] Exportar e conferir Gerber, BOM e CPL.
 - [ ] Aprovar orçamento antes do pedido.
-- [ ] Projetar gabinete e fixture de teste.
-- [ ] Implementar firmware de aquisição e baseline.
-- [ ] Pré-registrar protocolo e split do dataset.
-- [ ] Implementar e comparar modelo TinyML.
-- [ ] Integrar MQTT e dashboard.
+- [ ] Projetar mecanismos, carcaça e fixtures do conceito escolhido.
+- [ ] Implementar firmware e baseline funcional sem IA.
+- [ ] Pré-registrar protocolo de validação adequado ao conceito.
+- [ ] Implementar IA somente se ela superar ou complementar o baseline.
+- [ ] Integrar interface e conectividade previstas no conceito.
 
 ## Depois do recebimento
 

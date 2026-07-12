@@ -1,8 +1,10 @@
 # Rascunho de resposta à JLCPCB
 
-Status: `awaiting_user_approval`
+Status: `on_hold_concept_reopened`
 
-Assunto: Proposta de projeto ESP32-S3 + Edge AI para colaboração com a JLCPCB
+> NÃO ENVIAR. O conceito descrito abaixo pertence à V1 e foi reaberto pelo usuário. Preservado somente como histórico até a seleção V2.
+
+Assunto histórico: Proposta de projeto ESP32-S3 + Edge AI para colaboração com a JLCPCB
 
 Olá, Lua,
 

@@ -1,8 +1,10 @@
 # BOM Candidates
 
-Status: `unverified_candidates`
+Status: `historical_v1_on_hold`
 
-Nenhum item desta tabela está congelado. Não copiar códigos LCSC de exemplos de terceiros. Estoque, preço, elegibilidade para montagem e encapsulamento devem ser verificados na data de `BOM-FROZEN`.
+> BOM candidata do monitor de condição V1. Não auditar, comprar nem reutilizar como BOM da V2. Uma nova lista será derivada somente após `CONCEPT-SELECTED`.
+
+Nenhum item desta tabela está congelado. Não copiar códigos LCSC de exemplos de terceiros.
 
 | função | candidato principal | alternativas | critério de escolha | estado |
 | --- | --- | --- | --- | --- |

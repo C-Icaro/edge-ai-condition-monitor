@@ -1,8 +1,10 @@
 # Hardware
 
-Status: `not_started`
+Status: `historical_v1_on_hold`
 
-## Objetivo da revisão A
+> O objetivo abaixo pertence ao monitor de condição V1. O hardware da V2 permanece indefinido até `CONCEPT-SELECTED`.
+
+## Objetivo histórico da revisão A
 
 Placa vibration-first com ESP32-S3, sensor triaxial, USB-C, proteção, indicação local, botão, pontos de teste e interface de expansão.
 

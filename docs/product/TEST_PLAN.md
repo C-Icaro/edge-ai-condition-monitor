@@ -1,8 +1,10 @@
 # Test Plan
 
-Status: `pre_registered_draft`
+Status: `historical_v1_on_hold`
 
-## Regra
+> Plano do monitor de condição V1. Nenhum teste abaixo está autorizado ou pré-registrado para o conceito futuro. O plano será substituído após `CONCEPT-SELECTED`.
+
+## Regra histórica
 
 Resultados só existem em `RESULT-*` após execução. Números neste documento são critérios ou metas.
 

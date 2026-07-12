@@ -1,8 +1,10 @@
 # Dashboard
 
-Status: `not_started`
+Status: `historical_v1_on_hold`
 
-## Decisão suportada
+> Interface do monitor de condição V1. A V2 pode exigir web control, calibração ou outra jornada; não implementar antes de `CONCEPT-SELECTED`.
+
+## Decisão histórica suportada
 
 Qual dispositivo entrou em estado `inspect`, qual sinal sustenta o alerta, qual versão produziu a decisão e a conexão está saudável?
 

@@ -1,6 +1,6 @@
 # Media
 
-Status: `planned`
+Status: `concept_storyboards_pending`
 
 ## Organização futura
 
@@ -19,4 +19,4 @@ Status: `planned`
 - vincular gráfico ou demo a `RESULT-*`;
 - preservar a versão enviada para revisão e a versão publicada.
 
-O plano editorial está em `docs/partnership/CONTENT_PLAN.md`.
+O próximo artefato é um storyboard de 30 segundos para cada finalista escolhida. O plano editorial V1 está em espera em `docs/partnership/CONTENT_PLAN.md`.

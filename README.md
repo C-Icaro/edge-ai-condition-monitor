@@ -1,34 +1,29 @@
-# Edge AI Condition Monitor
+# JLCPCB AIoT Project Discovery
 
-Nó aberto de monitoramento de condição para motores, ventiladores e pequenas bancadas mecatrônicas, combinando PCB customizada, ESP32-S3, sensoriamento de vibração, inferência TinyML, conectividade IoT e gabinete fabricável.
+Exploração rastreável de um projeto aberto que combine PCB/PCBA, fabricação 3D, movimento físico, software e IA útil para uma possível colaboração com a JLCPCB.
 
-Status: `proposal_ready`
+Status: `concept_discovery_v2`
 
-> A colaboração com a JLCPCB está em negociação. Este repositório não afirma patrocínio, fabricação concluída, protótipo funcional ou desempenho de IA já validado.
+> A colaboração com a JLCPCB está em negociação. A seleção anterior foi reaberta a pedido do usuário. Este repositório não afirma patrocínio. Também não afirma conceito aprovado, fabricação concluída, protótipo funcional ou desempenho validado.
 
-## Decisão que o projeto suporta
+## Decisão atual
 
-O operador precisa inspecionar agora um equipamento de baixa tensão porque seu padrão de vibração se afastou do comportamento nominal?
+Qual projeto o autor realmente quer construir e mostrar, mantendo movimento/impacto visual, viabilidade, utilidade e integração natural dos serviços da JLCPCB?
 
-O MVP produzirá um **escore de anomalia e evidências observáveis**, não diagnóstico industrial, previsão de vida útil, certificação de segurança ou comando autônomo de desligamento.
+## Estado da seleção
 
-## Conceito selecionado
+Nenhum conceito está selecionado.
 
-O sistema proposto reúne:
+Seis opções estão em investigação:
 
-- PCB de duas camadas com ESP32-S3, sensor triaxial de vibração, USB-C, indicação local e interfaces de expansão;
-- firmware para aquisição, extração de atributos, inferência local e publicação MQTT;
-- pipeline reproduzível para dados, baseline determinístico e modelo TinyML;
-- dashboard para estado, evidência, versão do modelo e alertas;
-- gabinete e fixação rígida imprimíveis em 3D;
-- bancada de baixa tensão com anomalias controladas e protocolo de segurança;
-- arquivos abertos de projeto, fabricação, montagem, teste e reprodução.
+- MakerCam Motion Rig;
+- Sketchbot Generative Drawing Robot;
+- Moti Expressive Desk Robot;
+- ServoLab Motion Bench;
+- Inspectron PCB Stage;
+- Kinetic Light Creature.
 
-## Por que este projeto
-
-A escolha foi guiada por evidências públicas do portfólio de Carlos Icaro Paiva: engenharia de produto, mecatrônica, Arduino/ESP32, IoT, robótica, IA aplicada, visão computacional e produtos que explicitam evidências e limites. O conceito também permite demonstrar PCB, PCBA e impressão 3D de forma natural.
-
-A matriz comparativa está em `docs/product/CONCEPT_SELECTION.md` e o lastro está em `research_library/evidence_matrices/EVMATRIX-20260712-001.md`.
+O monitor de condição vibration-first permanece apenas como candidato histórico da V1. A matriz corrigida, as fontes e o próximo gate estão em `docs/product/CONCEPT_EXPLORATION_V2.md` e `research_library/evidence_matrices/EVMATRIX-20260712-002.md`.
 
 ## Cadeia de rastreabilidade
 
@@ -36,23 +31,22 @@ A matriz comparativa está em `docs/product/CONCEPT_SELECTION.md` e o lastro est
 
 Nenhuma etapa posterior promove uma hipótese de etapa anterior sem evidência registrada.
 
-## Escopo do primeiro MVP
+## Escopo invariável do futuro MVP
 
-Inclui monitoramento por vibração em bancada de 5–24 V, conectividade Wi-Fi, processamento local, alerta explicável, dataset versionado e demonstração ponta a ponta.
+Inclui movimento físico claramente filmável, PCB customizada, firmware reproduzível, peças 3D, baseline funcional sem IA, uma função de IA justificável quando aplicável, teste e documentação aberta.
 
-Exclui rede elétrica, máquinas industriais em produção, atuação automática, diagnóstico de falha específica, estimativa de vida útil remanescente, certificação e coleta de dados pessoais.
+Exclui pedido de fabricação, promessa técnica, envio do e-mail ou publicação antes da seleção e aprovação explícitas do conceito.
 
 ## Entregáveis planejados
 
 - fonte do esquemático e layout;
 - Gerber, BOM com códigos LCSC e CPL/Pick-and-Place;
-- firmware reproduzível;
-- fonte e artefato versionado do modelo;
-- protocolo, dataset e resultados de validação;
-- fonte do dashboard;
-- CAD e instruções do gabinete;
+- firmware e software reproduzíveis;
+- artefatos de IA e dados quando fizerem parte do conceito escolhido;
+- protocolo e resultados de validação;
+- CAD e instruções das peças mecânicas;
 - guia de montagem, bring-up e reprodução;
-- artigo técnico e conteúdo audiovisual com transparência de patrocínio;
+- artigo técnico e conteúdo audiovisual com transparência de apoio;
 - limitações, falhas encontradas e decisões de revisão.
 
 ## Estrutura
@@ -76,7 +70,8 @@ Leia nesta ordem:
 4. `docs/agent/PROJECT_CONTROL.md`;
 5. `TASKS.md`;
 6. `docs/agent/RISK_LOG.md`;
-7. `research_library/evidence_matrices/EVMATRIX-20260712-001.md`.
+7. `docs/product/CONCEPT_EXPLORATION_V2.md`;
+8. `research_library/evidence_matrices/EVMATRIX-20260712-002.md`.
 
 ## Validação local
 

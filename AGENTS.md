@@ -1,8 +1,8 @@
-# AGENTS - Edge AI Condition Monitor
+# AGENTS - JLCPCB AIoT Project Discovery
 
 ## Missão
 
-Operar este repositório como um sistema rastreável de engenharia aplicada para transformar uma oportunidade de parceria em um protótipo AIoT seguro, reproduzível, testado e documentado.
+Operar este repositório como um sistema rastreável de discovery e engenharia aplicada para selecionar, validar e entregar um protótipo físico seguro, reproduzível e documentado.
 
 ## Regra principal
 
@@ -19,13 +19,15 @@ Toda entrega segue:
 - execução: `TASKS.md` e `docs/agent/TASK_BANK.md`;
 - evidência: `docs/agent/EVIDENCE_LOG.md` e `research_library/`;
 - riscos: `docs/agent/RISK_LOG.md`;
-- critérios: `docs/product/REQUIREMENTS.md` e `docs/product/TEST_PLAN.md`;
+- discovery vigente: `docs/product/CONCEPT_EXPLORATION_V2.md` e `research_library/evidence_matrices/EVMATRIX-20260712-002.md`;
+- critérios após seleção: `docs/product/REQUIREMENTS.md` e `docs/product/TEST_PLAN.md`;
 - parceria: `docs/partnership/COLLABORATION_BRIEF.md`.
 
 Arquivos canônicos vencem conversa, memória solta e material promocional.
 
 ## Estados permitidos
 
+- `discovery`: alternativas abertas, sem conceito selecionado;
 - `proposed`: ideia ainda não aceita;
 - `planned`: requisito e critério definidos;
 - `designed`: fonte técnico criado e revisado;
@@ -41,12 +43,11 @@ Arquivos canônicos vencem conversa, memória solta e material promocional.
 
 - Não congelar componente sem datasheet, estoque para montagem, encapsulamento e código LCSC verificados na data da decisão.
 - Não gerar pedido sem revisão de esquemático, ERC, DRC, DFM, BOM, CPL, orientação e polaridade.
-- Não tratar saída de sensor sem calibração, taxa de amostragem medida e montagem mecânica registrada.
-- Não promover modelo sem baseline, separação de treino/validação/teste por sessão e relatório de latência/memória.
-- Não usar janelas do mesmo ensaio em treino e teste quando isso criar vazamento temporal.
-- Não chamar escore de anomalia de diagnóstico, manutenção preditiva completa ou previsão de falha.
-- Não conectar o protótipo à rede elétrica nem a equipamento de segurança crítica.
-- Não implementar desligamento autônomo no MVP.
+- Não executar requisito, arquitetura ou BOM da V1 enquanto `CONCEPT-SELECTED` estiver bloqueado.
+- Não congelar movimento sem prova unitária filmável, limites, parada segura e orçamento de potência.
+- Não promover IA sem baseline funcional, protocolo adequado e relatório de custo/desempenho.
+- Não usar IA de modo ornamental para cumprir narrativa promocional.
+- Não conectar protótipo à rede elétrica nem a equipamento de segurança crítica.
 - Não publicar credenciais, dados pessoais, cupons privados ou correspondência integral.
 
 ## Regras da parceria
@@ -63,14 +64,17 @@ Arquivos canônicos vencem conversa, memória solta e material promocional.
 ## Segurança
 
 - Trabalhar apenas em bancada de baixa tensão no MVP.
-- Usar guarda física e fixação antes de gerar desequilíbrio controlado.
-- Interromper ensaio diante de aquecimento, ruído, deslocamento, odor, corrente ou vibração fora dos limites do protocolo.
+- Usar guarda, fixação e parada acessível antes de energizar mecanismos.
+- Interromper ensaio diante de aquecimento, ruído, colisão, deslocamento, odor, corrente ou movimento fora dos limites do protocolo.
 - Registrar incidentes e quase incidentes em `docs/agent/RISK_LOG.md`.
 
 ## Stop gates
 
+- Sem duas finalistas escolhidas pelo usuário, não promover shortlist.
+- Sem storyboard, BOM preliminar e prova de movimento, não selecionar conceito.
+- Sem `CONCEPT-SELECTED`, não enviar proposta nem iniciar hardware específico.
 - Sem confirmação de apoio, não realizar pedido patrocinado.
-- Sem teste com módulos de desenvolvimento, não congelar a PCB.
+- Sem prova com módulos/mecanismo mínimo, não congelar a PCB.
 - Sem estoque verificado, não congelar BOM.
 - Sem ERC/DRC/DFM, não exportar pacote de fabricação final.
 - Sem bring-up aprovado, não iniciar coleta principal.

@@ -9,6 +9,15 @@ python scripts/validate_repository.py
 python -m unittest discover -s tests -v
 ```
 
+## QA de discovery V2
+
+- nenhum conceito é declarado selecionado antes do ranking e da prova das finalistas;
+- feedback de vontade autoral tem prioridade sobre pontuação derivada;
+- cada opção informa baseline útil sem IA;
+- duas finalistas recebem storyboard, BOM preliminar e prova filmada de movimento;
+- rascunho V1 permanece explicitamente bloqueado para envio;
+- artefatos técnicos V1 permanecem históricos e não executáveis.
+
 ## QA de rastreabilidade
 
 - toda decisão aceita aponta para evidência;
@@ -30,7 +39,7 @@ python -m unittest discover -s tests -v
 - polaridade, rotação e lado conferidos;
 - revisão e hash do pacote registrados.
 
-## QA de firmware e ML
+## QA de firmware e IA após `CONCEPT-SELECTED`
 
 - build reproduzível;
 - configuração sem segredo versionado;
@@ -52,10 +61,10 @@ python -m unittest discover -s tests -v
 
 ## Lacunas atuais
 
+- sem ranking das duas finalistas;
+- sem storyboard/BOM/prova filmada das finalistas;
+- sem conceito ou MVP selecionado;
 - sem aceite da parceria;
-- sem hardware;
-- sem decisão de EDA;
-- sem BOM auditada;
-- sem prova de viabilidade;
-- sem dataset ou resultado;
+- sem hardware, stack, EDA ou BOM definidos;
+- sem resultado;
 - canal principal ainda não definido por analytics.

@@ -1,6 +1,8 @@
 # ARCHITECTURE
 
-Status: `planned`
+Status: `historical_v1_on_hold`
+
+> A arquitetura técnica abaixo pertence ao monitor de condição V1. Não executar nem reutilizar como padrão até `CONCEPT-SELECTED`. A arquitetura operacional do repositório continua válida.
 
 ## Arquitetura operacional do repositório
 
@@ -16,7 +18,7 @@ research_library -> decisions -> requirements -> discipline sources
 - `docs/agent/EVIDENCE_LOG.md` promove outputs observados.
 - `docs/partnership/` separa obrigação comercial de conclusão técnica.
 
-## Arquitetura técnica provisória
+## Arquitetura técnica histórica V1
 
 ```text
 vibração -> sensor SPI -> ESP32-S3 -> janela -> features/FFT
@@ -54,7 +56,7 @@ Temperatura e corrente entram somente por interfaces de expansão se passarem pe
 
 `source EDA -> ERC/DRC -> export -> DFM -> Gerber/BOM/CPL -> revisão -> hash -> pedido`
 
-## Decisões em aberto
+## Decisões históricas suspensas
 
 - EasyEDA Pro versus KiCad;
 - sensor principal e taxa alvo;

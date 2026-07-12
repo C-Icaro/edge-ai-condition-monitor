@@ -1,6 +1,8 @@
 # Opportunity
 
-Status: `planned`
+Status: `historical_v1_on_hold`
+
+> Documento preservado como hipótese da V1. Não representa a oportunidade atual enquanto a seleção V2 estiver aberta.
 
 ## Problema
 

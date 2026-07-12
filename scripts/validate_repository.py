@@ -25,6 +25,7 @@ REQUIRED_FILES = (
     "docs/partnership/CONTENT_PLAN.md",
     "docs/partnership/SPONSORSHIP_DISCLOSURE.md",
     "docs/product/CONCEPT_SELECTION.md",
+    "docs/product/CONCEPT_EXPLORATION_V2.md",
     "docs/product/REQUIREMENTS.md",
     "docs/product/TEST_PLAN.md",
     "docs/product/SAFETY.md",
@@ -32,6 +33,8 @@ REQUIRED_FILES = (
     "research_library/SOURCE_REGISTRY.md",
     "research_library/GAP_MAP.md",
     "research_library/evidence_matrices/EVMATRIX-20260712-001.md",
+    "research_library/evidence_matrices/EVMATRIX-20260712-002.md",
+    "research_library/search_logs/SEARCH-20260712-002.md",
     "hardware/README.md",
     "firmware/README.md",
     "ml/README.md",
@@ -73,15 +76,21 @@ def validate_repository(root: Path = ROOT) -> list[str]:
 
     if (root / "README.md").is_file():
         readme = read("README.md", root)
-        if "Status: `proposal_ready`" not in readme:
-            errors.append("README must declare proposal_ready")
+        if "Status: `concept_discovery_v2`" not in readme:
+            errors.append("README must declare concept_discovery_v2")
+        if "Nenhum conceito está selecionado" not in readme:
+            errors.append("README must state that no concept is selected")
+        if "não afirma conceito aprovado" not in readme.casefold():
+            errors.append("README must explicitly avoid claiming an approved concept")
         if "não afirma patrocínio" not in readme.casefold():
             errors.append("README must explicitly avoid claiming sponsorship")
 
     if (root / "docs/partnership/RESPONSE_DRAFT.md").is_file():
         response = read("docs/partnership/RESPONSE_DRAFT.md", root)
-        if "Status: `awaiting_user_approval`" not in response:
-            errors.append("response draft must await user approval")
+        if "Status: `on_hold_concept_reopened`" not in response:
+            errors.append("response draft must be on hold while concept selection is open")
+        if "NÃO ENVIAR" not in response:
+            errors.append("historical response draft must explicitly block sending")
 
     if (root / "docs/product/BOM_CANDIDATES.md").is_file():
         bom = read("docs/product/BOM_CANDIDATES.md", root)
@@ -89,15 +98,32 @@ def validate_repository(root: Path = ROOT) -> list[str]:
             errors.append("BOM candidates must not contain unaudited LCSC codes")
 
     source_registry = root / "research_library/SOURCE_REGISTRY.md"
+    sources_directory = root / "research_library/sources"
     if source_registry.is_file():
         registry = source_registry.read_text(encoding="utf-8")
-        for number in range(1, 9):
-            source_id = f"SRC-20260712-{number:03d}"
-            source_card = root / "research_library/sources" / f"{source_id}.md"
-            if source_id not in registry:
-                errors.append(f"source missing from registry: {source_id}")
-            if not source_card.is_file():
-                errors.append(f"source card missing: {source_card.relative_to(root)}")
+        registered_source_ids = set(re.findall(r"SRC-\d{8}-\d{3}", registry))
+        source_card_ids = {path.stem for path in sources_directory.glob("SRC-*.md")}
+        for source_id in sorted(registered_source_ids - source_card_ids):
+            errors.append(f"source card missing: research_library/sources/{source_id}.md")
+        for source_id in sorted(source_card_ids - registered_source_ids):
+            errors.append(f"source card missing from registry: {source_id}")
+
+    concept_exploration = root / "docs/product/CONCEPT_EXPLORATION_V2.md"
+    if concept_exploration.is_file():
+        exploration = concept_exploration.read_text(encoding="utf-8")
+        required_options = {
+            "MakerCam Motion Rig",
+            "Sketchbot Generative Drawing Robot",
+            "Moti Expressive Desk Robot",
+            "ServoLab Motion Bench",
+            "Inspectron PCB Stage",
+            "Kinetic Light Creature",
+        }
+        for option in sorted(required_options):
+            if option not in exploration:
+                errors.append(f"concept option missing from V2 exploration: {option}")
+        if "Status: `user_ranking_pending`" not in exploration:
+            errors.append("V2 exploration must await user ranking")
 
     requirements = root / "docs/product/REQUIREMENTS.md"
     tests = root / "docs/product/TEST_PLAN.md"

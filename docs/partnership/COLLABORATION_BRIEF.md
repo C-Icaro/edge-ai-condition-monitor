@@ -1,6 +1,6 @@
 # Collaboration Brief - JLCPCB
 
-Status: `proposal_ready`
+Status: `concept_selection_open`
 
 ## Origem
 
@@ -31,24 +31,19 @@ Este resumo combina a correspondência fornecida pelo usuário e o briefing púb
 | `REQ-PAR-009` | considerar até três dias para feedback | buffer até D+28 e publicação até D+30 |
 | `REQ-PAR-010` | apresentar vantagens com palavras próprias | somente vantagens realmente observadas |
 
-## Conceito proposto
+## Conceito
 
-Nó de monitoramento de condição vibration-first com:
+Nenhum conceito está aprovado. A V1 foi reaberta por baixo movimento/impacto visual.
 
-- ESP32-S3 e sensor triaxial em PCB customizada;
-- PCBA quando o orçamento permitir;
-- detecção local de anomalias com baseline e TinyML;
-- MQTT e dashboard explicável;
-- gabinete e fixture impressos em 3D;
-- projeto aberto com arquivos de fabricação e validação.
+A shortlist V2 contém MakerCam, Sketchbot, Moti, ServoLab, Inspectron e Kinetic Light Creature. A proposta só será reescrita depois de o usuário selecionar e aprovar um MVP.
 
 ## Apoio solicitado
 
 Proposta inicial para negociação:
 
-- fabricação de 5 PCBs, com ao menos 2–5 unidades montadas;
+- fabricação e montagem de quantidade compatível com o conceito escolhido, definida após BOM preliminar;
 - componentes elegíveis da PCBA;
-- uma revisão de gabinete/fixture em impressão 3D;
+- uma revisão de mecanismos, gabinete ou fixture em impressão 3D;
 - frete e eventual apoio com custos de importação claramente definidos;
 - uma contingência de revisão de PCB se houver problema de fabricação confirmado;
 - kit de produção audiovisual com câmera de ação ou equipamento equivalente para bancada e close-ups, microfone, iluminação e tripé/suporte superior;

@@ -1,6 +1,8 @@
 # TASK_BANK
 
-Status: `active`
+Status: `historical_v1_on_hold`
+
+> As tarefas abaixo pertencem ao monitor V1 e não estão autorizadas. O backlog ativo de discovery está em `TASKS.md`.
 
 | task_id | tarefa | depende de | evidência de conclusão | estado |
 | --- | --- | --- | --- | --- |
