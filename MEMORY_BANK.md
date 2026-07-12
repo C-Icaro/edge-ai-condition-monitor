@@ -23,6 +23,14 @@ Status: `active`
 - Sensores de temperatura e corrente permanecem expansões; o núcleo do MVP é vibração.
 - Nome do repositório: `edge-ai-condition-monitor`.
 
+## 2026-07-12 - Produção audiovisual
+
+- O usuário solicitou incluir apoio de produção audiovisual na proposta.
+- A solicitação usa linguagem funcional: câmera de ação ou equivalente para bancada e close-ups, microfone, iluminação e suporte.
+- Modalidades aceitas para negociação: envio direto, doação, empréstimo, verba adicional, reembolso previamente aprovado ou locação.
+- Propriedade, frete, tributos, seguro, devolução e marco inicial do prazo precisam de confirmação escrita.
+- Nenhum equipamento ou orçamento audiovisual está confirmado.
+
 ## Próximo gate
 
-Obter aceite do usuário para a resposta proposta e confirmação escrita da JLCPCB sobre apoio, orçamento, serviços, prazo, revisão e direitos de reutilização antes de qualquer pedido patrocinado.
+Obter aceite do usuário para a resposta proposta e confirmação escrita da JLCPCB sobre apoio técnico e audiovisual, orçamento, serviços, prazo, revisão e direitos de reutilização antes de qualquer pedido patrocinado.

@@ -51,8 +51,10 @@ Proposta inicial para negociação:
 - uma revisão de gabinete/fixture em impressão 3D;
 - frete e eventual apoio com custos de importação claramente definidos;
 - uma contingência de revisão de PCB se houver problema de fabricação confirmado;
+- kit de produção audiovisual com câmera de ação ou equipamento equivalente para bancada e close-ups, microfone, iluminação e tripé/suporte superior;
+- como alternativas ao envio do kit, verba adicional, reembolso previamente aprovado ou locação;
 - link/cupom e ativos oficiais de marca;
-- eventual remuneração de produção separada de créditos de fabricação.
+- eventual remuneração de produção separada de créditos de fabricação e do apoio audiovisual.
 
 Quantidades são proposta, não acordo.
 
@@ -61,14 +63,16 @@ Quantidades são proposta, não acordo.
 1. teto de créditos, moeda, serviços e validade;
 2. quantidade de PCBs/PCBAs e cobertura de componentes estendidos;
 3. cobertura de impressão 3D, frete e tributos;
-4. prazo contado do recebimento integral dos itens;
-5. entregáveis obrigatórios e plataforma principal;
-6. remuneração além de produtos/créditos;
-7. exclusividade e conflito com futuros patrocinadores;
-8. direitos de repostagem, edição, impulsionamento e uso de imagem;
-9. escopo da revisão prévia e liberdade de publicar falhas/limites reais;
-10. procedimento se produto atrasar ou uma revisão de hardware for necessária;
-11. autorização separada caso ArtRobots seja envolvida.
+4. disponibilidade e modalidade do apoio audiovisual: envio, doação, empréstimo, reembolso, verba adicional ou locação;
+5. propriedade, frete, tributos, seguro e eventual devolução do kit audiovisual;
+6. prazo contado do recebimento integral de todos os itens apoiados, incluindo equipamento audiovisual quando aplicável;
+7. entregáveis obrigatórios e plataforma principal;
+8. remuneração além de produtos, créditos e apoio audiovisual;
+9. exclusividade e conflito com futuros patrocinadores;
+10. direitos de repostagem, edição, impulsionamento e uso de imagem;
+11. escopo da revisão prévia e liberdade de publicar falhas/limites reais;
+12. procedimento se produto atrasar ou uma revisão de hardware for necessária;
+13. autorização separada caso ArtRobots seja envolvida.
 
 ## Posição recomendada
 

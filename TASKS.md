@@ -16,6 +16,7 @@ Status: `proposal_ready`
 
 - [ ] Revisar e autorizar o envio de `docs/partnership/RESPONSE_DRAFT.md`.
 - [ ] Confirmar com a JLCPCB orçamento/crédito, PCB/PCBA, impressão 3D, frete, impostos, quantidade e número de revisões.
+- [ ] Confirmar kit ou verba audiovisual, modalidade, propriedade, frete, tributos, seguro e eventual devolução.
 - [ ] Confirmar direitos de repostagem, exclusividade e escopo da revisão prévia.
 - [ ] Definir canal principal com base em métricas reais de audiência.
 - [ ] Escolher EasyEDA Pro ou KiCad em `DEC-20260712-006`.
@@ -44,4 +45,4 @@ Status: `proposal_ready`
 - [ ] Capturar montagem, testes, falhas e limitações.
 - [ ] Enviar conteúdo para revisão até D+25.
 - [ ] Incorporar correções factuais sem alterar resultados técnicos.
-- [ ] Publicar até D+30, condicionado ao recebimento integral e revisão no prazo.
+- [ ] Publicar até D+30, condicionado ao recebimento integral de hardware e apoio audiovisual acordados e à revisão no prazo.
