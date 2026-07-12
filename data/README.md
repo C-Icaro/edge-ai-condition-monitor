@@ -1,8 +1,10 @@
 # Data
 
-Status: `empty_by_design`
+Status: `historical_v1_on_hold`
 
-## Política
+> Estrutura de dados preparada para vibração/ML na V1. Privacidade e integridade continuam obrigatórias, mas schemas e splits serão redefinidos conforme o conceito V2.
+
+## Política histórica
 
 - dados brutos grandes ficam fora do Git e entram por release, storage ou Git LFS decidido posteriormente;
 - manifests, schemas, hashes, splits e amostras pequenas podem ser versionados;

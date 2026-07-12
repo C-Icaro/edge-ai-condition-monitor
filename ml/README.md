@@ -1,8 +1,10 @@
 # Machine Learning
 
-Status: `not_started`
+Status: `historical_v1_on_hold`
 
-## Objetivo
+> Plano de ML do monitor de condição V1. A V2 exige primeiro um baseline útil sem IA; modalidade, dados e métricas serão definidos após `CONCEPT-SELECTED`.
+
+## Objetivo histórico
 
 Comparar um baseline simples com um modelo TinyML para detectar mudança de condição em sessões físicas independentes.
 

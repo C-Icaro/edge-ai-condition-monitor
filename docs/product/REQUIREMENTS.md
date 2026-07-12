@@ -1,8 +1,10 @@
 # Requirements
 
-Status: `draft_v1`
+Status: `historical_v1_on_hold`
 
-Metas permanecem provisórias até `FEASIBILITY-PASS` e `DATASET-FROZEN`.
+> Requisitos do monitor de condição V1. Preservados para auditoria, mas não executáveis. Um conjunto novo será criado após `CONCEPT-SELECTED`.
+
+As metas abaixo eram provisórias e não se aplicam à discovery V2.
 
 ## Requisitos funcionais
 

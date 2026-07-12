@@ -1,8 +1,10 @@
 # Mechanical
 
-Status: `not_started`
+Status: `historical_v1_on_hold`
 
-## Escopo
+> Mecânica do monitor de condição V1. A V2 precisa derivar envelope, atuadores, graus de liberdade e zonas de risco do conceito escolhido.
+
+## Escopo histórico
 
 - gabinete da PCB;
 - acesso a USB, botão, LED e expansão;

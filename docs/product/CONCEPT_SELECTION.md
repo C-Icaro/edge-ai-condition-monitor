@@ -1,8 +1,11 @@
 # Concept Selection
 
-Status: `decided`
+Status: `historical_v1_reopened`
 
-Decisão: `DEC-20260712-001`
+Decisão original: `DEC-20260712-001`
+Decisão de reabertura: `DEC-20260712-007`
+
+> Esta matriz é preservada para auditoria. Ela não representa a seleção atual porque subponderou vontade autoral, movimento e impacto visual. A exploração vigente está em `docs/product/CONCEPT_EXPLORATION_V2.md`.
 
 ## Critérios
 
@@ -30,7 +33,7 @@ Notas de 1 a 5. O total ponderado é um instrumento de decisão interno, não ev
 
 Cálculo: `soma(peso × nota / 5)`.
 
-## Justificativa da escolha
+## Justificativa histórica da escolha
 
 ### Aderência
 
@@ -54,6 +57,6 @@ Um novo monitor ambiental repetiria parte da narrativa do SafeCafe. O monitor de
 - a fixture pode ser aplicada a um motor de robô, sem transformar a ArtRobots em parceira formal;
 - visão computacional pode documentar o ensaio no futuro, mas não integra o MVP.
 
-## Condições de reversão
+## Reabertura executada
 
-Reabrir a decisão se a prova de viabilidade falhar, se o sensor adequado não estiver disponível para PCBA ou se o apoio aprovado não cobrir a complexidade mínima.
+A decisão foi reaberta em 2026-07-12 após o usuário informar que a ideia não o agradava e identificar pouco movimento/impacto visual como causa principal. Nenhum requisito técnico desta V1 autoriza execução enquanto a V2 estiver aberta.

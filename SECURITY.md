@@ -2,7 +2,7 @@
 
 ## Supported state
 
-O projeto está em fase de proposta. Nenhuma revisão é atualmente certificada para uso industrial, rede elétrica, controle de segurança ou operação sem supervisão.
+O projeto está em discovery V2, sem conceito selecionado. Nenhuma revisão é certificada para uso industrial, rede elétrica, controle de segurança ou operação sem supervisão.
 
 ## Reporte responsável
 
@@ -12,8 +12,8 @@ Reporte vulnerabilidades sem incluir credenciais, dados pessoais, detalhes explo
 
 - não conectar o protótipo à rede elétrica;
 - não usá-lo para desligamento de emergência;
-- não confiar no escore de anomalia como diagnóstico;
-- não operar perto de partes móveis sem guarda e fixação;
+- não confiar em saída de automação ou IA como função de segurança;
+- não operar mecanismos sem fixação, limites, parada acessível e guarda/distância quando aplicável;
 - não publicar SSID, senha, token MQTT ou segredo de API;
 - não reutilizar datasets com pessoas ou identificadores sem base legal e revisão específica.
 

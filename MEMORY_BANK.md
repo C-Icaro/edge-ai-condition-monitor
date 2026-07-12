@@ -15,13 +15,15 @@ Status: `active`
 - O portfólio público enfatiza prova verificável, limites honestos, SafeCafe, Digital Twin e interfaces operacionais.
 - O GitHub público destaca Vidratus, projetos Arduino/ESP32, robótica, visão computacional e engenharia da computação.
 
-## 2026-07-12 - Conceito
+## 2026-07-12 - Conceito V1 e reabertura
 
-- Selecionado: nó vibration-first de monitoramento de condição com ESP32-S3 e detecção de anomalias na borda.
-- Posicionamento permitido no MVP: monitoramento de condição e detecção de anomalias em bancada.
-- Posicionamento proibido sem evidência adicional: diagnóstico industrial, manutenção preditiva completa e vida útil remanescente.
-- Sensores de temperatura e corrente permanecem expansões; o núcleo do MVP é vibração.
-- Nome do repositório: `edge-ai-condition-monitor`.
+- O monitor vibration-first foi a primeira seleção, mas o usuário informou que a ideia não o agradava.
+- Motivo específico: pouco movimento ou impacto visual.
+- Direções desejadas: robótica e mecanismos, ferramenta maker/laboratório e experiência criativa.
+- A seleção V1 foi superada por `DEC-20260712-007`; seus artefatos permanecem históricos.
+- Nenhum conceito está selecionado na V2.
+- Shortlist atual: MakerCam, Sketchbot, Moti, ServoLab, Inspectron e Kinetic Light Creature.
+- O nome `edge-ai-condition-monitor` é provisório e deve ser revisto depois de `CONCEPT-SELECTED`.
 
 ## 2026-07-12 - Produção audiovisual
 
@@ -33,4 +35,4 @@ Status: `active`
 
 ## Próximo gate
 
-Obter aceite do usuário para a resposta proposta e confirmação escrita da JLCPCB sobre apoio técnico e audiovisual, orçamento, serviços, prazo, revisão e direitos de reutilização antes de qualquer pedido patrocinado.
+Obter o ranking de duas finalistas pelo usuário, produzir storyboard/BOM/prova barata e registrar `CONCEPT-SELECTED`. Somente depois reescrever a proposta e negociar apoio técnico/audiovisual com a JLCPCB.

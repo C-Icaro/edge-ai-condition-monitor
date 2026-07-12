@@ -1,8 +1,10 @@
 # Content Plan
 
-Status: `planned_unconfirmed`
+Status: `historical_v1_on_hold`
 
-## Objetivo editorial
+> Narrativa e cronograma específicos do monitor V1. Não produzir nem enviar. A estrutura comercial do briefing permanece útil, mas storyboard e cenas serão recriados após `CONCEPT-SELECTED`.
+
+## Objetivo editorial histórico
 
 Mostrar como uma hipótese de Edge AI vira hardware fabricável e teste reproduzível, sem transformar um demo de bancada em promessa industrial.
 
@@ -16,7 +18,7 @@ Mostrar como uma hipótese de Edge AI vira hardware fabricável e teste reproduz
 
 O canal principal permanece `channel_pending` até análise de métricas reais.
 
-## Narrativa do vídeo principal
+## Narrativa histórica do vídeo principal
 
 | bloco | conteúdo | evidência visual |
 | --- | --- | --- |
@@ -44,7 +46,7 @@ A parceria deve aparecer antes de 50% da duração. A versão proposta a colocar
 - arquivo enviado para revisão até D+25;
 - feedback classificado e resolvido antes da publicação.
 
-## Cronograma relativo ao recebimento integral
+## Cronograma histórico relativo ao recebimento integral
 
 | janela | entrega |
 | --- | --- |

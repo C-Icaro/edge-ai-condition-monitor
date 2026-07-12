@@ -1,6 +1,6 @@
-# AI Onboarding - Edge AI Condition Monitor
+# AI Onboarding - JLCPCB AIoT Project Discovery
 
-Status: `project_v1`
+Status: `concept_discovery_v2`
 
 ## Missão
 
@@ -8,9 +8,11 @@ Conduzir pesquisa, negociação, engenharia e documentação sem promover hipót
 
 ## Situação atual
 
-- Conceito selecionado e ainda não aceito pela JLCPCB.
-- Nenhum componente congelado.
-- Nenhum esquemático, PCB, firmware, modelo ou gabinete implementado.
+- A seleção V1 foi reaberta por falta de movimento/impacto visual.
+- Seis opções V2 estão registradas e nenhuma foi selecionada.
+- O rascunho de e-mail V1 está em espera e não deve ser enviado.
+- Nenhum componente, mecanismo, stack ou EDA está congelado.
+- Nenhum esquemático, PCB, firmware, modelo ou gabinete foi implementado.
 - Nenhuma métrica de desempenho medida.
 - Nenhum conteúdo patrocinado autorizado para publicação.
 
@@ -47,7 +49,7 @@ Fontes ajudam a formular requisitos e riscos. Não transferir métricas de artig
 
 ### Prova de viabilidade
 
-Antes da PCB, usar módulos disponíveis para medir aquisição, ruído, taxa de amostragem, custo computacional e protocolo de bancada.
+Antes da PCB, escolher duas finalistas e provar um movimento unitário filmável de cada uma, com storyboard e BOM preliminar.
 
 ### Hardware
 
@@ -55,7 +57,7 @@ A revisão A só fica `fabrication_ready` depois de estoque, datasheets, ERC, DR
 
 ### Dados e IA
 
-Congelar protocolo, estados controlados, split por sessão e baseline antes da avaliação final. O conjunto de teste não orienta tuning.
+Definir o papel da IA depois do conceito. Toda opção precisa continuar útil com baseline determinístico; dados, split e métricas dependem da modalidade escolhida.
 
 ### Conteúdo
 

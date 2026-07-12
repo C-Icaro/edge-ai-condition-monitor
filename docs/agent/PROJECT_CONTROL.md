@@ -1,79 +1,66 @@
 # PROJECT_CONTROL
 
-Status: `proposal_ready`
+Status: `concept_discovery_v2`
 
 Última atualização: 2026-07-12
 
 ## Missão
 
-Entregar um protótipo aberto, seguro e reproduzível de monitoramento de condição por vibração, adequado para demonstrar engenharia de PCB, edge AI, IoT e fabricação digital em uma colaboração transparente.
+Selecionar e validar um projeto aberto, seguro e reproduzível que combine movimento físico, PCB/PCBA, fabricação 3D e software/IA útil para uma colaboração transparente.
 
 ## Questão-macro
 
-É possível construir e documentar, no escopo de uma colaboração de pequeno porte, um nó ESP32-S3 que detecte mudanças controladas no padrão vibracional de uma bancada de baixa tensão e apresente a evidência sem prometer diagnóstico industrial?
+Qual conceito gera vontade autoral, movimento visualmente forte e uma demonstração clara, sem ultrapassar aproximadamente um mês de desenvolvimento após o recebimento?
 
-## Hipótese de valor
+## Evidência de preferência
 
-Um dispositivo vibration-first que processa sinais localmente e explica o alerta por atributos observáveis gera conteúdo técnico mais diferenciador e reutilizável do que outro monitor ambiental genérico, mantendo escopo compatível com uma PCB pequena e um mês de validação após o recebimento.
+- direções: robótica e mecanismos, ferramenta maker/laboratório e experiência criativa;
+- rejeição da V1: pouco movimento ou impacto visual;
+- estado: seis opções investigadas, nenhuma selecionada.
 
-## Usuários iniciais
-
-- estudante ou maker testando motores e ventiladores de baixa tensão;
-- equipe universitária de robótica em bancada de prototipagem;
-- educador demonstrando sensores, FFT, TinyML e IoT;
-- desenvolvedor avaliando uma arquitetura aberta de monitoramento.
-
-A ArtRobots não é parte formal do projeto até autorização e definição de responsabilidades.
-
-## Escopo
+## Escopo da descoberta V2
 
 Inclui:
 
-- bancada supervisionada de 5–24 V;
-- vibração triaxial como sinal principal;
-- PCB customizada com ESP32-S3;
-- features determinísticas e modelo TinyML comparável;
-- alerta local, MQTT e dashboard;
-- gabinete/fixação 3D;
-- arquivos de fabricação e reprodução;
-- negociação de kit ou verba de produção audiovisual para viabilizar a entrega;
-- artigo e conteúdo audiovisual após validação.
+- MakerCam, Sketchbot, Moti, ServoLab, Inspectron e Kinetic Light Creature;
+- storyboard, BOM preliminar e prova barata para duas finalistas;
+- PCB/PCBA e peças 3D como requisitos invariáveis;
+- baseline útil sem IA antes de qualquer feature de IA;
+- negociação de kit ou verba de produção audiovisual;
+- documentação e conteúdo após seleção e validação.
 
 Exclui:
 
-- rede elétrica e máquinas industriais em produção;
-- comando de segurança ou desligamento autônomo;
-- diagnóstico certificado de rolamento, desalinhamento ou desgaste;
-- vida útil remanescente;
-- integração obrigatória de corrente/temperatura na revisão A;
-- coleta com seres humanos ou dados pessoais;
-- uso formal da ArtRobots sem aceite;
-- publicação ou pedido sem autorização.
+- tratar pontuação interna como escolha do usuário;
+- executar requisitos específicos do monitor V1;
+- congelar EDA, MCU, sensores, atuadores ou BOM antes do conceito;
+- envolver formalmente a ArtRobots sem autorização;
+- enviar proposta, realizar pedido ou publicar sem autorização.
 
 ## Estado por frente
 
 | Frente | Estado | Próximo gate |
 | --- | --- | --- |
-| Parceria | `proposed` | aceite escrito de escopo e apoio técnico/audiovisual |
-| Produto | `planned` | confirmação das premissas com parceiro |
-| Hardware | `proposed` | prova de viabilidade e auditoria de BOM |
-| Firmware | `proposed` | placa/sensor de desenvolvimento definidos |
-| Dados/ML | `planned` | protocolo pré-registrado |
-| Dashboard | `proposed` | contrato MQTT definido |
-| Mecânica | `proposed` | envelope da PCB e fixture definidos |
-| Conteúdo | `planned` | canal e apoio confirmados |
+| Parceria | `on_hold` | conceito final aprovado pelo usuário |
+| Produto | `discovery_v2` | duas finalistas escolhidas |
+| Hardware | `blocked` | conceito e prova barata definidos |
+| Firmware | `blocked` | conceito e arquitetura preliminar definidos |
+| Dados/IA | `blocked` | papel da IA e baseline definidos |
+| Interface | `blocked` | jornada da opção selecionada definida |
+| Mecânica | `discovery_v2` | movimento unitário provado |
+| Conteúdo | `planned` | storyboard da finalista aprovado |
 
 ## Gates
 
 | Gate | Condição de saída | Estado |
 | --- | --- | --- |
-| `PARTNER-CONFIRMED` | escopo, apoio técnico/audiovisual, modalidade, propriedade, logística, prazo e direitos confirmados por escrito | bloqueado |
-| `FEASIBILITY-PASS` | aquisição e baseline executam em módulos de desenvolvimento | bloqueado |
-| `BOM-FROZEN` | estoque, LCSC, datasheets, custo e alternativas auditados | bloqueado |
+| `CONCEPT-SHORTLIST` | usuário escolhe duas finalistas | bloqueado |
+| `FEASIBILITY-PASS` | storyboard, BOM e um movimento provado para cada finalista | bloqueado |
+| `CONCEPT-SELECTED` | usuário escolhe uma opção e aprova seu MVP | bloqueado |
+| `PARTNER-CONFIRMED` | conceito, apoio técnico/audiovisual, logística, prazo e direitos confirmados por escrito | bloqueado |
+| `BOM-FROZEN` | estoque, datasheets, custo e alternativas auditados | bloqueado |
 | `FABRICATION-READY` | ERC, DRC, DFM, Gerber, BOM e CPL aprovados | bloqueado |
-| `BRINGUP-PASS` | alimentação, USB, MCU, sensor e interfaces passam | bloqueado |
-| `DATASET-FROZEN` | protocolo, sessões, labels e split congelados | bloqueado |
-| `MODEL-VALIDATED` | baseline e TinyML avaliados no holdout | bloqueado |
+| `BRINGUP-PASS` | alimentação, controle, movimento e interfaces passam | bloqueado |
 | `CONTENT-APPROVED` | checklist técnico, divulgação e revisão concluídos | bloqueado |
 | `PUBLISHED` | URLs e evidências públicas registradas | bloqueado |
 
@@ -81,18 +68,15 @@ Exclui:
 
 Metas, não resultados:
 
-- 100% dos requisitos críticos ligados a teste;
-- taxa de amostragem real e jitter medidos;
-- inferência local com latência e memória reportadas;
-- F1 macro alvo de 0,85 para estados controlados, se houver classificador;
-- taxa de falso alerta alvo inferior a 5% em sessão nominal estável de 30 minutos;
-- zero amostra do mesmo ensaio físico em treino e teste;
-- zero alegação pública sem `RESULT-*`;
-- pacote de fabricação reproduzível e versionado;
-- após o recebimento integral do hardware e apoio audiovisual acordados, conteúdo enviado para revisão até D+25 e publicação alvo até D+30.
-
-As metas podem ser revisadas antes de `DATASET-FROZEN`; depois disso, mudanças exigem nova versão e justificativa.
+- duas finalistas escolhidas explicitamente pelo usuário;
+- storyboard de 30 segundos por finalista;
+- BOM e risco preliminares por finalista;
+- um movimento unitário filmável provado por finalista;
+- função útil sem IA declarada;
+- nenhuma escolha baseada apenas na pontuação da matriz;
+- zero envio, pedido ou alegação pública antes de `CONCEPT-SELECTED`;
+- depois da seleção, requisitos e métricas específicos serão versionados.
 
 ## Próxima decisão
 
-Autorizar ou editar a resposta proposta em `docs/partnership/RESPONSE_DRAFT.md`.
+Usuário escolher duas opções finalistas em `docs/product/CONCEPT_EXPLORATION_V2.md`.

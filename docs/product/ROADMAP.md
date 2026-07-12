@@ -1,6 +1,8 @@
 # Roadmap
 
-Status: `planned`
+Status: `historical_v1_on_hold`
+
+> Roadmap do candidato V1. Um roadmap novo será criado somente depois de `CONCEPT-SELECTED`.
 
 ## Fase 0 - Parceria e viabilidade
 

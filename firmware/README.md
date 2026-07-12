@@ -1,8 +1,10 @@
 # Firmware
 
-Status: `not_started`
+Status: `historical_v1_on_hold`
 
-## Responsabilidades
+> Responsabilidades do monitor de condição V1. O firmware da V2 será definido somente após `CONCEPT-SELECTED`.
+
+## Responsabilidades históricas
 
 - boot e autoteste;
 - aquisição do sensor com contadores de qualidade;

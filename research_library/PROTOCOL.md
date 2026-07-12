@@ -1,6 +1,6 @@
 # Research Protocol
 
-Status: `project_v1`
+Status: `active_v2`
 
 ## Objetivo
 
