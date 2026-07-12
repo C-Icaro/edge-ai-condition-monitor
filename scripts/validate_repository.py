@@ -82,6 +82,8 @@ def validate_repository(root: Path = ROOT) -> list[str]:
             errors.append("README must state that no concept is selected")
         if "não afirma conceito aprovado" not in readme.casefold():
             errors.append("README must explicitly avoid claiming an approved concept")
+        if "não afirma patrocínio" not in readme.casefold():
+            errors.append("README must explicitly avoid claiming sponsorship")
 
     if (root / "docs/partnership/RESPONSE_DRAFT.md").is_file():
         response = read("docs/partnership/RESPONSE_DRAFT.md", root)

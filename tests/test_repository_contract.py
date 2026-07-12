@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import shutil
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -23,6 +25,28 @@ class RepositoryContractTests(unittest.TestCase):
         self.assertIn("não afirma patrocínio", readme)
         self.assertIn("partner-confirmed", project_control)
         self.assertIn("bloqueado", project_control)
+
+    def test_standalone_validator_requires_sponsorship_disclaimer(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            temporary_root = Path(temporary_directory) / "repository"
+            shutil.copytree(
+                ROOT,
+                temporary_root,
+                ignore=shutil.ignore_patterns(".git", "__pycache__"),
+            )
+            readme_path = temporary_root / "README.md"
+            readme = readme_path.read_text(encoding="utf-8").replace(
+                "Este repositório não afirma patrocínio.",
+                "Aviso de patrocínio removido.",
+            )
+            readme_path.write_text(readme, encoding="utf-8")
+
+            errors = validate_repository(temporary_root)
+
+            self.assertIn(
+                "README must explicitly avoid claiming sponsorship",
+                errors,
+            )
 
     def test_concept_selection_is_reopened(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
