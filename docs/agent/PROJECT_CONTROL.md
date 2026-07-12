@@ -36,6 +36,7 @@ Inclui:
 - alerta local, MQTT e dashboard;
 - gabinete/fixação 3D;
 - arquivos de fabricação e reprodução;
+- negociação de kit ou verba de produção audiovisual para viabilizar a entrega;
 - artigo e conteúdo audiovisual após validação.
 
 Exclui:
@@ -53,7 +54,7 @@ Exclui:
 
 | Frente | Estado | Próximo gate |
 | --- | --- | --- |
-| Parceria | `proposed` | aceite escrito de escopo e apoio |
+| Parceria | `proposed` | aceite escrito de escopo e apoio técnico/audiovisual |
 | Produto | `planned` | confirmação das premissas com parceiro |
 | Hardware | `proposed` | prova de viabilidade e auditoria de BOM |
 | Firmware | `proposed` | placa/sensor de desenvolvimento definidos |
@@ -66,7 +67,7 @@ Exclui:
 
 | Gate | Condição de saída | Estado |
 | --- | --- | --- |
-| `PARTNER-CONFIRMED` | escopo, apoio, prazo e direitos confirmados por escrito | bloqueado |
+| `PARTNER-CONFIRMED` | escopo, apoio técnico/audiovisual, modalidade, propriedade, logística, prazo e direitos confirmados por escrito | bloqueado |
 | `FEASIBILITY-PASS` | aquisição e baseline executam em módulos de desenvolvimento | bloqueado |
 | `BOM-FROZEN` | estoque, LCSC, datasheets, custo e alternativas auditados | bloqueado |
 | `FABRICATION-READY` | ERC, DRC, DFM, Gerber, BOM e CPL aprovados | bloqueado |
@@ -88,7 +89,7 @@ Metas, não resultados:
 - zero amostra do mesmo ensaio físico em treino e teste;
 - zero alegação pública sem `RESULT-*`;
 - pacote de fabricação reproduzível e versionado;
-- conteúdo enviado para revisão até D+25 e publicação alvo até D+30.
+- após o recebimento integral do hardware e apoio audiovisual acordados, conteúdo enviado para revisão até D+25 e publicação alvo até D+30.
 
 As metas podem ser revisadas antes de `DATASET-FROZEN`; depois disso, mudanças exigem nova versão e justificativa.
 

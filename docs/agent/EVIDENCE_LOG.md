@@ -14,8 +14,10 @@ Status: `active`
 
 ## Evidência ainda necessária
 
-- aceite escrito da JLCPCB;
+- aceite escrito da JLCPCB para o escopo e o apoio técnico/audiovisual;
 - orçamento, créditos, itens, quantidade, frete e impostos;
+- confirmação da modalidade audiovisual, propriedade, frete, tributos, seguro e eventual devolução;
+- confirmação de que D+0 começa no recebimento integral de todos os itens acordados;
 - estoque e códigos LCSC no momento do freeze;
 - prova de viabilidade com hardware real;
 - resultados de ERC/DRC/DFM;
