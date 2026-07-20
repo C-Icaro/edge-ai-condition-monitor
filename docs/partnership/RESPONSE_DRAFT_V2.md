@@ -20,9 +20,9 @@ Dos seis conceitos que investiguei, selecionei dois finalistas que melhor combin
 
 1. **MakerCam Motion Rig**: rig motorizado de câmera para gravações de bancada e maker. É o conceito com melhor equilíbrio entre movimento, utilidade imediata e necessidade real de produção audiovisual. Usa PCB customizada para controle de motores, firmware reproduzível e peças 3D para trilhos e suportes.
 
-2. **Sketchbot Generative Drawing Robot**: robô que desenha fisicamente a partir de arte generativa. Demonstração física clara com complexidade mecânica controlável. Usa PCB para controle de steppers/servos, firmware de movimento e peças 3D para o mecanismo de plotagem.
+2. **Condition Monitor Vibration-First**: nó aberto de monitoramento de condição para pequenos motores, ventiladores e bancadas mecatrônicas de baixa tensão. A placa usa ESP32-S3 e sensoriamento triaxial de vibração para extrair indicadores do sinal, executar detecção de anomalias localmente e publicar o estado por IoT em um dashboard. Usa PCB customizada, firmware reproduzível e peças 3D para gabinete e fixture de sensor.
 
-Ambos incluem baseline funcional sem IA e uma função de IA justificável (reconhecimento de cena no MakerCam, classificação de traço no Sketchbot). Vou executar uma prova de conceito de baixo custo com peças que já tenho para confirmar viabilidade antes de fechar o escopo.
+Ambos incluem baseline funcional sem IA e uma função de IA justificável (reconhecimento de cena no MakerCam, detecção de anomalias por TinyML no Condition Monitor). Vou executar uma prova de conceito de baixo custo com peças que já tenho para confirmar viabilidade antes de fechar o escopo.
 
 ## Conteúdos previstos
 
